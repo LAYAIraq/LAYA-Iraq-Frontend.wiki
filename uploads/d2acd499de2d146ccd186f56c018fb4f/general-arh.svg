@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="878px" preserveAspectRatio="none" style="width:1400px;height:878px;" version="1.1" viewBox="0 0 1400 878" width="1400px" zoomAndPan="magnify"><defs><filter height="300%" id="f2kmqs0kv9ul6" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><text fill="#000000" font-family="sans-serif" font-size="18" lengthAdjust="spacing" textLength="261" x="563" y="16.708">LAYA Architecture (General)</text><!--MD5=[262cf7aeac67abaaf58a91af39021e4e]
+cluster laya--><polygon fill="#FFFFFF" filter="url(#f2kmqs0kv9ul6)" points="16,26.9531,141,26.9531,148,49.25,901,49.25,901,530.4531,16,530.4531,16,26.9531" style="stroke:#000000;stroke-width:1.5;"/><line style="stroke:#000000;stroke-width:1.5;" x1="16" x2="148" y1="49.25" y2="49.25"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="119" x="20" y="41.9482">LAYA Frontend</text><!--MD5=[d1a1120c5ba475f3b14f4eec3b595af7]
+cluster Vue--><rect fill="#FFFFFF" filter="url(#f2kmqs0kv9ul6)" height="248.5" style="stroke:#000000;stroke-width:1.5;" width="358" x="495" y="241.9531"/><rect fill="#FFFFFF" height="10" style="stroke:#000000;stroke-width:1.5;" width="15" x="833" y="246.9531"/><rect fill="#FFFFFF" height="2" style="stroke:#000000;stroke-width:1.5;" width="4" x="831" y="248.9531"/><rect fill="#FFFFFF" height="2" style="stroke:#000000;stroke-width:1.5;" width="4" x="831" y="252.9531"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="30" x="659" y="267.9482">Vue</text><!--MD5=[7b2df66254154ab6db4b87943e3003c5]
+cluster Vuex--><rect fill="#FFFFFF" filter="url(#f2kmqs0kv9ul6)" height="293" style="stroke:#000000;stroke-width:1.5;" width="399" x="56" y="85.9531"/><rect fill="#FFFFFF" height="10" style="stroke:#000000;stroke-width:1.5;" width="15" x="435" y="90.9531"/><rect fill="#FFFFFF" height="2" style="stroke:#000000;stroke-width:1.5;" width="4" x="433" y="92.9531"/><rect fill="#FFFFFF" height="2" style="stroke:#000000;stroke-width:1.5;" width="4" x="433" y="96.9531"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="39" x="236" y="111.9482">Vuex</text><!--MD5=[7ce1723ddb6e6233854253973eae5a71]
+cluster Store--><rect fill="#FFFFFF" filter="url(#f2kmqs0kv9ul6)" height="210" style="stroke:#000000;stroke-width:1.5;" width="229" x="186" y="136.9531"/><rect fill="#FFFFFF" height="10" style="stroke:#000000;stroke-width:1.5;" width="15" x="395" y="141.9531"/><rect fill="#FFFFFF" height="2" style="stroke:#000000;stroke-width:1.5;" width="4" x="393" y="143.9531"/><rect fill="#FFFFFF" height="2" style="stroke:#000000;stroke-width:1.5;" width="4" x="393" y="147.9531"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="44" x="278.5" y="162.9482">Store</text><!--MD5=[e169ac431914a6adb8cf110c9da1459f]
+cluster DB--><path d="M1044,580.4531 C1044,570.4531 1218.5,570.4531 1218.5,570.4531 C1218.5,570.4531 1393,570.4531 1393,580.4531 L1393,861.4531 C1393,871.4531 1218.5,871.4531 1218.5,871.4531 C1218.5,871.4531 1044,871.4531 1044,861.4531 L1044,580.4531 " fill="#FFFFFF" filter="url(#f2kmqs0kv9ul6)" style="stroke:#000000;stroke-width:1.5;"/><path d="M1044,580.4531 C1044,590.4531 1218.5,590.4531 1218.5,590.4531 C1218.5,590.4531 1393,590.4531 1393,580.4531 " fill="none" style="stroke:#000000;stroke-width:1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="22" x="1207.5" y="605.4482">DB</text><!--MD5=[a85c67f2d53ea7aa434ffc04de47f07c]
+cluster SQLITE--><polygon fill="#FFFFFF" filter="url(#f2kmqs0kv9ul6)" points="1084,636.4531,1146,636.4531,1153,658.75,1361,658.75,1361,839.4531,1084,839.4531,1084,636.4531" style="stroke:#000000;stroke-width:1.5;"/><line style="stroke:#000000;stroke-width:1.5;" x1="1084" x2="1153" y1="658.75" y2="658.75"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="56" x="1088" y="651.4482">SQLITE</text><!--MD5=[3d3cd76ac90e577366be3a1431c06e0a]
+entity Bootstrap--><rect fill="#FEFECE" filter="url(#f2kmqs0kv9ul6)" height="46.2969" style="stroke:#A80036;stroke-width:1.5;" width="113" x="538.5" y="284.9531"/><rect fill="#FEFECE" height="10" style="stroke:#A80036;stroke-width:1.5;" width="15" x="631.5" y="289.9531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="629.5" y="291.9531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="629.5" y="295.9531"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="73" x="553.5" y="317.9482">Bootstrap</text><!--MD5=[b3f9ce35a7fb02f17e77cbfb68df038b]
+entity FontAwesome--><rect fill="#FEFECE" filter="url(#f2kmqs0kv9ul6)" height="46.2969" style="stroke:#A80036;stroke-width:1.5;" width="142" x="687" y="284.9531"/><rect fill="#FEFECE" height="10" style="stroke:#A80036;stroke-width:1.5;" width="15" x="809" y="289.9531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="807" y="291.9531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="807" y="295.9531"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="102" x="702" y="317.9482">FontAwesome</text><!--MD5=[456d654d7146787e0d06343bd3dd586e]
+entity VueLS--><rect fill="#FEFECE" filter="url(#f2kmqs0kv9ul6)" height="46.2969" style="stroke:#A80036;stroke-width:1.5;" width="84" x="553" y="420.4531"/><rect fill="#FEFECE" height="10" style="stroke:#A80036;stroke-width:1.5;" width="15" x="617" y="425.4531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="615" y="427.4531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="615" y="431.4531"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="44" x="568" y="453.4482">VueLS</text><!--MD5=[845ebdfc335412a743244c723e17eae9]
+entity LAYA Plugins--><rect fill="#FEFECE" filter="url(#f2kmqs0kv9ul6)" height="46.2969" style="stroke:#A80036;stroke-width:1.5;" width="131" x="672.5" y="420.4531"/><rect fill="#FEFECE" height="10" style="stroke:#A80036;stroke-width:1.5;" width="15" x="783.5" y="425.4531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="781.5" y="427.4531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="781.5" y="431.4531"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="91" x="687.5" y="453.4482">LAYA Plugins</text><!--MD5=[953a8c67cfe21abaf9bf45dad8506ca8]
+entity Router--><rect fill="#FEFECE" filter="url(#f2kmqs0kv9ul6)" height="46.2969" style="stroke:#A80036;stroke-width:1.5;" width="89" x="80.5" y="171.9531"/><rect fill="#FEFECE" height="10" style="stroke:#A80036;stroke-width:1.5;" width="15" x="149.5" y="176.9531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="147.5" y="178.9531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="147.5" y="182.9531"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="49" x="95.5" y="204.9482">Router</text><!--MD5=[e29493a8775effcafa538aa0485107d1]
+entity auth--><rect fill="#FEFECE" filter="url(#f2kmqs0kv9ul6)" height="46.2969" style="stroke:#A80036;stroke-width:1.5;" width="72" x="205" y="171.9531"/><rect fill="#FEFECE" height="10" style="stroke:#A80036;stroke-width:1.5;" width="15" x="257" y="176.9531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="255" y="178.9531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="255" y="182.9531"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="32" x="220" y="204.9482">auth</text><!--MD5=[31b21fb70010ea497407a87b0269b7ad]
+entity edit--><rect fill="#FEFECE" filter="url(#f2kmqs0kv9ul6)" height="46.2969" style="stroke:#A80036;stroke-width:1.5;" width="69" x="312.5" y="171.9531"/><rect fill="#FEFECE" height="10" style="stroke:#A80036;stroke-width:1.5;" width="15" x="361.5" y="176.9531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="359.5" y="178.9531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="359.5" y="182.9531"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="29" x="327.5" y="204.9482">edit</text><!--MD5=[6a72a9d6eab8eb0e9eb98a2e45641f4f]
+entity note--><rect fill="#FEFECE" filter="url(#f2kmqs0kv9ul6)" height="46.2969" style="stroke:#A80036;stroke-width:1.5;" width="74" x="202" y="284.9531"/><rect fill="#FEFECE" height="10" style="stroke:#A80036;stroke-width:1.5;" width="15" x="256" y="289.9531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="254" y="291.9531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="254" y="295.9531"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="34" x="217" y="317.9482">note</text><!--MD5=[7acc01a6845e7bd2e8afe94137bb9829]
+entity profile--><rect fill="#FEFECE" filter="url(#f2kmqs0kv9ul6)" height="46.2969" style="stroke:#A80036;stroke-width:1.5;" width="88" x="311" y="284.9531"/><rect fill="#FEFECE" height="10" style="stroke:#A80036;stroke-width:1.5;" width="15" x="379" y="289.9531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="377" y="291.9531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="377" y="295.9531"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="48" x="326" y="317.9482">profile</text><!--MD5=[05577095657396f9d4581bc91886fc8f]
+entity Course--><rect fill="#FEFECE" filter="url(#f2kmqs0kv9ul6)" height="46.2969" style="stroke:#A80036;stroke-width:1.5;" width="89" x="1100.5" y="671.4531"/><rect fill="#FEFECE" height="10" style="stroke:#A80036;stroke-width:1.5;" width="15" x="1169.5" y="676.4531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="1167.5" y="678.4531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="1167.5" y="682.4531"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="49" x="1115.5" y="704.4482">Course</text><!--MD5=[ab921963541db960270a109b1d3d0a50]
+entity Enrollment--><rect fill="#FEFECE" filter="url(#f2kmqs0kv9ul6)" height="46.2969" style="stroke:#A80036;stroke-width:1.5;" width="120" x="1225" y="671.4531"/><rect fill="#FEFECE" height="10" style="stroke:#A80036;stroke-width:1.5;" width="15" x="1325" y="676.4531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="1323" y="678.4531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="1323" y="682.4531"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="80" x="1240" y="704.4482">Enrollment</text><!--MD5=[562d2b6036646f89ab39d2707e55f641]
+entity Profile--><rect fill="#FEFECE" filter="url(#f2kmqs0kv9ul6)" height="46.2969" style="stroke:#A80036;stroke-width:1.5;" width="87" x="1101.5" y="777.4531"/><rect fill="#FEFECE" height="10" style="stroke:#A80036;stroke-width:1.5;" width="15" x="1168.5" y="782.4531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="1166.5" y="784.4531"/><rect fill="#FEFECE" height="2" style="stroke:#A80036;stroke-width:1.5;" width="4" x="1166.5" y="788.4531"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="47" x="1116.5" y="810.4482">Profile</text><!--MD5=[96f7e1299d4a43069e6ed32352fcac20]
+entity HTTP--><ellipse cx="952" cy="307.9531" fill="#FEFECE" filter="url(#f2kmqs0kv9ul6)" rx="8" ry="8" style="stroke:#A80036;stroke-width:1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="37" x="933.5" y="337.9482">HTTP</text><!--MD5=[fee662a292a0353a69bd162820bae93b]
+entity User--><ellipse cx="946" cy="412.4531" fill="#FEFECE" filter="url(#f2kmqs0kv9ul6)" rx="8" ry="8" style="stroke:#A80036;stroke-width:1.5;"/><path d="M946,420.4531 L946,447.4531 M933,428.4531 L959,428.4531 M946,447.4531 L933,462.4531 M946,447.4531 L959,462.4531 " fill="none" filter="url(#f2kmqs0kv9ul6)" style="stroke:#A80036;stroke-width:1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="31" x="930.5" y="480.9482">User</text><!--MD5=[a6db0c926898241e7c594507fb3ca544]
+entity Backend--><polygon fill="#FEFECE" filter="url(#f2kmqs0kv9ul6)" points="997,423.9531,1083,423.9531,1090,446.25,1107,446.25,1107,463.25,997,463.25,997,423.9531" style="stroke:#000000;stroke-width:1.5;"/><line style="stroke:#000000;stroke-width:1.5;" x1="997" x2="1090" y1="446.25" y2="446.25"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="68" x="1007" y="439.9482">Backend</text><!--MD5=[b0067869f6cce7f90ecf4177a2df19e1]
+link laya to HTTP--><path d="M901.1279,211.2445 C901.3979,211.7525 901.6731,212.2702 901.9532,212.7971 C902.5133,213.851 903.0931,214.9418 903.6906,216.0658 C904.8855,218.3139 906.151,220.6948 907.4714,223.1788 C910.112,228.1469 912.9719,233.5274 915.9244,239.0821 C927.7343,261.3009 941.0255,286.3066 947.694,298.8531 " fill="none" id="laya-HTTP" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[f3b7eaed3edb9d7937adfd004f37e642]
+reverse link HTTP to Backend--><path d="M964.323,325.4041 C983.006,350.3471 1018.4,397.5931 1038.02,423.7871 " fill="none" id="HTTP-backto-Backend" style="stroke:#A80036;stroke-width:1.0;"/><path d="M953.3316,324.8381 A9,9 0 0 0 966.8693 314.6975" style="stroke:#A80036;stroke-width:1.5;fill:none;"/><!--MD5=[e51c87b4fe94d727f0d0dd704a0cbc3c]
+link Backend to DB--><path d="M1052,463.1681 C1052,477.4189 1052,498.6021 1052,522.4427 C1052,534.363 1052,546.9477 1052,559.6623 C1052,562.8409 1052,566.0277 1052,569.2142 C1052,569.6126 1052,570.0109 1052,570.4092 " fill="none" id="Backend-DB" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[5b84ee7173cbd813683c3eac7254ceb7]
+link Vuex to HTTP--><path d="M455.515,219.7729 C456.2502,219.956 457.0607,220.1329 457.9439,220.3038 C461.4766,220.9875 466.1723,221.5753 471.866,222.0788 C483.2535,223.0858 498.6331,223.7559 516.6845,224.1832 C552.7873,225.0378 599.5775,224.921 646.4933,224.5849 C740.3248,223.9126 834.6585,222.3631 845,225.9531 C888.58,241.0821 928.755,281.2631 944.723,298.6931 " fill="none" id="Vuex-HTTP" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[0dabf85edc3fdb083adc7b3648626987]
+link Vuex to Vue--><path d="M455.144,228.23 C455.2149,228.3933 455.2861,228.5565 455.3575,228.7197 C455.5003,229.0462 455.644,229.3726 455.7886,229.699 C456.3669,231.0043 456.959,232.3084 457.5633,233.6098 C459.9808,238.8156 462.5946,243.9791 465.3048,249.0133 C470.7252,259.0815 476.5311,268.6322 481.9224,276.9678 C484.618,281.1355 487.2101,284.9995 489.5984,288.4726 C490.7926,290.2091 491.9359,291.8479 493.0158,293.378 C493.5558,294.1431 494.0798,294.881 494.5865,295.5904 C494.7132,295.7678 494.8388,295.9433 494.9632,296.1171 " fill="none" id="Vuex-Vue" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[7346da4a8799342276be0c3543f8b989]
+link HTTP to User--><path d="M951.625,317.3041 C950.87,334.0861 949.128,372.8601 947.781,402.8361 " fill="none" id="HTTP-User" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[6d5bcae3f5c859d00ddf0f7d9f3da8c7]
+link Bootstrap to FontAwesome--><!--MD5=[c6324842624db3bebab0006bd1844d54]
+link Bootstrap to VueLS--><!--MD5=[ea568803e55b8b3d76a7520b7016ed58]
+link VueLS to LAYA Plugins--><!--MD5=[3220dbb662a520376e9accc2721e0966]
+link auth to edit--><!--MD5=[95c1e91d2861fb0f9b36f8bec6b16169]
+link auth to note--><!--MD5=[b419ecd45e978963a86890361f700611]
+link note to profile--><!--MD5=[a03223965e41269993d064f216ff3993]
+link Course to Enrollment--><!--MD5=[ce862ea5ae45d66926a42f8ce9b97d0d]
+link Course to Profile--><!--MD5=[aa1e64ed56ffe5130eb5bbb9f8226522]
+@startuml
+title LAYA Architecture (General)
+
+package "LAYA Frontend" as laya {
+
+    component "Vue" {
+        
+        component "Bootstrap"
+        component "FontAwesome"
+        component "VueLS"
+        [LAYA Plugins]
+
+    }
+    component "Vuex" {
+        component "Store" {
+            [auth]
+            [edit]
+            [note]
+            [profile]
+        }
+        [Router]
+    }
+    
+    
+}
+
+interface HTTP
+actor "User"
+
+package "Backend"
+database "DB" {
+    package SQLITE {
+    [Course]
+    [Enrollment]
+    [Profile]
+    }
+}
+
+laya - - HTTP
+HTTP )- - Backend
+Backend - - DB
+Vuex - - HTTP
+Vuex - - Vue
+HTTP - - User
+@enduml
+
+PlantUML version 1.2021.4beta3(Unknown compile time)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>
+
