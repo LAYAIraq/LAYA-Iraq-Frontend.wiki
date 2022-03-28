@@ -1,7 +1,3 @@
-DEPLOY ACCESS TOKEN: Bkri_RcUTMxHkkz72ykp
-
-Clone access token: G6aDQhxcJzywsaSX2zom
-
 This is the wiki for LAYA developers. It lays out the general architecture for LAYA. For description of single functions, please consult the file.
 
 [toc]
